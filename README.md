@@ -19,4 +19,6 @@
 
 화면 진입, 날짜 선택, 섭취 체크, 검색 열기, 루틴 추가·삭제, 메뉴 이동을 기록합니다. 영양제 이름, 검색어, 선택 날짜는 이벤트 속성에 포함하지 않습니다. SDK는 동의 후 인터넷에서 로드됩니다.
 
+SDK Autocapture를 활성화했습니다. Autocapture 페이지 조회와 `track_pageview`는 비활성화해 중복 조회를 방지합니다. 기존 수동 이벤트와 세션 리플레이 설정은 유지합니다. 루틴 목록과 대화상자에는 민감한 요소 정보 보호를 위해 `mp-sensitive`를 적용했습니다.
+
 로컬 HTTP 실행 예시는 `py -m http.server 8000`입니다. 이후 `http://localhost:8000/?mixpanel=setup`을 엽니다. EU 또는 India 프로젝트는 `MIXPANEL_API_HOST`를 각각 `https://api-eu.mixpanel.com`, `https://api-in.mixpanel.com`으로 변경합니다.
