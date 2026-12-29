@@ -21,4 +21,10 @@
 
 SDK Autocapture를 활성화했습니다. Autocapture 페이지 조회와 `track_pageview`는 비활성화해 중복 조회를 방지합니다. 기존 수동 이벤트와 세션 리플레이 설정은 유지합니다. 루틴 목록과 대화상자에는 민감한 요소 정보 보호를 위해 `mp-sensitive`를 적용했습니다.
 
+## 세션 리플레이
+
+분석 설정에서 **세션 리플레이 녹화에 동의**를 선택하면 동의한 브라우저의 세션을 100% 샘플링하도록 설정됩니다. `?mixpanel=setup`에서 선택을 변경할 수 있습니다. 텍스트와 입력값은 마스킹하며 이미지, 루틴 목록, 대화상자는 녹화에서 제외합니다. 콘솔 녹화는 비활성화합니다.
+
+Mixpanel 프로젝트의 Session Replay에서 녹화 결과를 확인하세요. 실제 수집에는 프로젝트 토큰과 참여 동의가 필요합니다.
+
 로컬 HTTP 실행 예시는 `py -m http.server 8000`입니다. 이후 `http://localhost:8000/?mixpanel=setup`을 엽니다. EU 또는 India 프로젝트는 `MIXPANEL_API_HOST`를 각각 `https://api-eu.mixpanel.com`, `https://api-in.mixpanel.com`으로 변경합니다.
